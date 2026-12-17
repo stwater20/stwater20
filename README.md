@@ -1,63 +1,17 @@
-<div align="center">
-
-# 👋 Hi, I'm Sheng-Shan Chen (stwater20)
-
-Welcome to my GitHub profile! Here's a quick look at my activity and stats.
-
-[![Visit SecTools.tw](https://img.shields.io/badge/Visit-SecTools.tw-0A66C2?style=for-the-badge)](https://sectools.tw)
-[![Support on LikeCoin](https://img.shields.io/badge/Support-LikeCoin-yellow?style=for-the-badge)](https://button.like.co/ryan1420)
-
-</div>
-
----
-
-## 📊 My Programming Stats
-
-<div align="center">
-
-<img src="https://github-stats-extended.vercel.app/api/top-langs?username=stwater20&layout=compact&theme=default" alt="Top Languages" />
-
-<a href="https://github.com/stats-organization/github-stats-extended">
-    <img src="https://github-stats-extended.vercel.app/api?username=stwater20&show_icons=true&theme=default" alt="GitHub Stats" />
+<a href="https://sectools.tw/">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./sectools-dark.svg">
+    <img width="100%" src="./sectools-light.svg" alt="Sheng-Shan Chen · stwater20 · SecTools.tw">
+  </picture>
 </a>
 
-</div>
+<p align="center">
+  <img width="55%" src="https://github-stats-extended.vercel.app/api?username=stwater20&amp;show_icons=true&amp;theme=default" alt="GitHub stats">
+  <img width="42%" src="https://github-stats-extended.vercel.app/api/top-langs?username=stwater20&amp;layout=compact&amp;theme=default" alt="Top languages">
+</p>
 
----
+<img width="100%" src="./city.svg" alt="Taipei contribution skyline">
 
-## 🐍 Contribution Snake
+<p align="center">If one of my tools saved you time or a tutorial helped you get started,<br>your coffee helps me keep these tools running and write the next guide.</p>
 
-Watch my GitHub contributions get eaten by a snake! (auto-updated every 24h by GitHub Actions)
-
-<div align="center">
-
-<picture>
-<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/stwater20/stwater20/output/github-contribution-grid-snake-dark.svg" />
-<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/stwater20/stwater20/output/github-contribution-grid-snake.svg" />
-<img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/stwater20/stwater20/output/github-contribution-grid-snake.svg" />
-</picture>
-
-</div>
-
----
-
-## 🔗 Links and Resources
-
-- 🛡️ [My Security Tools Website](https://sectools.tw)
-- ❤️ [Support my work on LikeCoin](https://button.like.co/ryan1420)
-
----
-
-## 💬 Support This Project
-
-<div align="center">
-
-[![Visit SecTools.tw](https://img.shields.io/badge/Visit-SecTools.tw-blue?style=for-the-badge)](https://sectools.tw)
-
-</div>
-
-This repository is maintained by **Sheng-Shan Chen**. If you find these materials helpful, please consider supporting his open-source cybersecurity community:
-
-**[https://sectools.tw](https://sectools.tw)** – A curated platform for threat intelligence tools, labs, and educational content.
-
-Your support helps grow high-quality, practitioner-driven resources for the next generation of security learners.
+<p align="center"><a href="https://buymeacoffee.com/stwater20"><img width="202" src="./coffee.svg" alt="Buy Me a Coffee"></a></p>
