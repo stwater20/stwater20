@@ -14,4 +14,4 @@
 
 <p align="center">Enjoy my tools or tutorials? A coffee helps me keep them going.</p>
 
-<p align="center"><a href="https://ko-fi.com/stwater20"><img width="202" src="./coffee.svg" alt="Support on Ko-fi"></a></p>
+<p align="center"><a href="https://sectools.tw/support"><img width="202" src="./coffee.svg" alt="Sponsor a coffee"></a></p>
